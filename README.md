@@ -5,6 +5,8 @@ Script PowerShell che verifica, sul PC da aggiornare, se la macchina è pronta p
 
 Non installa nulla e non modifica il sistema: legge soltanto le informazioni di sistema e mostra un report a colori.
 
+<img width="1116" height="627" alt="Info" src="https://github.com/user-attachments/assets/1b133d31-7c23-41c4-a9d1-bc3e16a41254" />
+
 ## Cosa controlla
 
 | Voce | Cosa viene letto | Esito |
