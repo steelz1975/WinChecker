@@ -95,7 +95,6 @@ Show 'Core / Frequenza' $(if ($cpu.NumberOfCores -ge 2 -and $ghz -ge 1) {'OK'} e
 $ram = [math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory / 1GB, 1)
 Show 'RAM' $(if ($ram -ge 7.6) {'OK'} else {'KO'}) "$ram GB (minimo 8 GB)"
 
-
 # ---------- Disco ----------
 $d = Get-CimInstance Win32_LogicalDisk -Filter "DeviceID='$env:SystemDrive'"
 $tot = [math]::Round($d.Size / 1GB, 1); $lib = [math]::Round($d.FreeSpace / 1GB, 1)
